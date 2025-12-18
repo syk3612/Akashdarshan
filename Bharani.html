@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bharani Nakshatra | Akashdarshan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: white;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 50px;
+      background: rgba(2,6,23,0.7);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    header a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    header a:hover {
+      text-shadow: 0 0 12px #60a5fa;
+    }
+
+    /* MAIN */
+    .content {
+      min-height: 100vh;
+      padding: 160px 60px 80px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* TITLE */
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 30px rgba(239,68,68,0.6);
+    }
+
+    .dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #fecaca, #ef4444);
+      box-shadow: 0 0 20px rgba(239,68,68,0.9);
+    }
+
+    /* INTRO */
+    .intro {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #e5e7eb;
+      margin-bottom: 45px;
+      max-width: 720px;
+    }
+
+    /* BLOCK */
+    .block {
+      margin-bottom: 45px;
+    }
+
+    .block h2 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      color: #fca5a5;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .block ul {
+      padding-left: 20px;
+    }
+
+    .block li {
+      margin-bottom: 10px;
+      color: #dbeafe;
+      line-height: 1.7;
+    }
+
+    /* SKY BOX */
+    .sky-box {
+      margin-top: 20px;
+      height: 220px;
+      border-radius: 20px;
+      background: radial-gradient(circle at center, #020617, #000);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 35px rgba(239,68,68,0.35);
+    }
+
+    /* CONSTELLATION LINES */
+    .constellation-lines {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .constellation-lines line {
+      stroke: rgba(239,68,68,0.75);
+      stroke-width: 2;
+      filter: drop-shadow(0 0 6px rgba(239,68,68,0.9));
+    }
+
+    /* STARS */
+    .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(255,255,255,0.9);
+      z-index: 2;
+      cursor: pointer;
+    }
+
+    .star.main {
+      width: 10px;
+      height: 10px;
+      background: #fecaca;
+      box-shadow: 0 0 22px rgba(239,68,68,1);
+    }
+
+    /* TOOLTIP */
+    .star::after {
+      content: attr(data-name);
+      position: absolute;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(2,6,23,0.9);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      white-space: nowrap;
+      color: #fecaca;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      box-shadow: 0 0 10px rgba(239,68,68,0.6);
+    }
+
+    .star:hover::after {
+      opacity: 1;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .content {
+        padding: 140px 25px 70px;
+      }
+
+      .title {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>🌌 Akashdarshan</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="nakshatra.html">Nakshatras</a>
+  </nav>
+</header>
+
+<section class="content">
+
+  <h1 class="title">
+    <div class="dot"></div>
+    Bharani
+  </h1>
+
+  <p class="intro">
+    Bharani is the second Nakshatra and represents transformation, endurance,
+    and the power of birth and death. It carries intense energy linked with
+    discipline, responsibility, and deep inner strength.
+  </p>
+
+  <div class="block">
+    <h2>🔭 Basic Facts</h2>
+    <ul>
+      <li><strong>Zodiac Sign:</strong> Aries (Mesha)</li>
+      <li><strong>Symbol:</strong> Yoni (Womb)</li>
+      <li><strong>Ruling Planet:</strong> Venus (Shukra)</li>
+      <li><strong>Deity:</strong> Yama (God of Dharma & Death)</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h2>⭐ Stars of Bharani Nakshatra</h2>
+    <ul>
+      <li><strong>Primary Star:</strong> 41 Arietis</li>
+      <li><strong>Constellation:</strong> Aries</li>
+      <li><strong>Nature:</strong> Compact and intense stellar region</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h2>📏 Distance from Earth</h2>
+    <ul>
+      <li><strong>41 Arietis:</strong> ~166 light-years</li>
+      <li>Associated stars lie deeper than Ashwini</li>
+    </ul>
+  </div>
+
+  <div class="block">
+    <h2>🌌 How Bharani Appears in the Sky</h2>
+    <p class="intro">
+      Bharani appears slightly east of Ashwini in Aries, forming a compact
+      triangular pattern symbolizing containment and controlled power.
+    </p>
+
+    <div class="sky-box">
+
+      <!-- CONSTELLATION LINES -->
+      <svg class="constellation-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="45" y1="50" x2="55" y2="40" />
+        <line x1="55" y1="40" x2="65" y2="55" />
+        <line x1="65" y1="55" x2="45" y2="50" />
+      </svg>
+
+      <!-- STARS -->
+      <div class="star main" data-name="41 Arietis" style="top:50%; left:45%;"></div>
+      <div class="star" data-name="Bharani Star" style="top:40%; left:55%;"></div>
+      <div class="star" data-name="Bharani Star" style="top:55%; left:65%;"></div>
+
+    </div>
+  </div>
+
+</section>
+
+<footer>
+  © 2025 Akashdarshan ✨
+</footer>
+
+</body>
+</html>

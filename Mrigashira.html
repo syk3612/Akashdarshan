@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mrigashira Nakshatra | Akashdarshan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: white;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 50px;
+      background: rgba(2,6,23,0.7);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    header a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    header a:hover {
+      text-shadow: 0 0 12px #34d399;
+    }
+
+    /* MAIN */
+    .content {
+      min-height: 100vh;
+      padding: 160px 60px 80px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* TITLE */
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 30px rgba(52,211,153,0.6);
+    }
+
+    .dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #bbf7d0, #10b981);
+      box-shadow: 0 0 22px rgba(52,211,153,0.9);
+    }
+
+    /* INTRO */
+    .intro {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #e5e7eb;
+      margin-bottom: 45px;
+      max-width: 720px;
+    }
+
+    /* BLOCK */
+    .block {
+      margin-bottom: 45px;
+    }
+
+    .block h2 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      color: #a7f3d0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .block ul {
+      padding-left: 20px;
+    }
+
+    .block li {
+      margin-bottom: 10px;
+      color: #dbeafe;
+      line-height: 1.7;
+    }
+
+    /* SKY BOX */
+    .sky-box {
+      margin-top: 20px;
+      height: 240px;
+      border-radius: 20px;
+      background: radial-gradient(circle at center, #020617, #000);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 35px rgba(52,211,153,0.35);
+    }
+
+    /* STARS */
+    .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(255,255,255,0.9);
+      cursor: pointer;
+    }
+
+    .star.main {
+      width: 11px;
+      height: 11px;
+      background: #bbf7d0;
+      box-shadow: 0 0 24px rgba(52,211,153,1);
+    }
+
+    /* TOOLTIP */
+    .star::after {
+      content: attr(data-name);
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(2,6,23,0.9);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      color: #a7f3d0;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      box-shadow: 0 0 10px rgba(52,211,153,0.6);
+    }
+
+    .star:hover::after {
+      opacity: 1;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .content {
+        padding: 140px 25px 70px;
+      }
+
+      .title {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div>🌌 Akashdarshan</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="nakshatra.html">Nakshatras</a>
+    </nav>
+  </header>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <h1 class="title">
+      <div class="dot"></div>
+      Mrigashira
+    </h1>
+
+    <p class="intro">
+      Mrigashira Nakshatra represents curiosity, searching, and exploration.
+      Symbolized by a deer’s head, it reflects a restless mind always seeking
+      knowledge, beauty, and truth.
+    </p>
+
+    <div class="block">
+      <h2>🔭 Basic Facts</h2>
+      <ul>
+        <li><strong>Zodiac Signs:</strong> Taurus & Gemini</li>
+        <li><strong>Symbol:</strong> Deer’s Head</li>
+        <li><strong>Ruling Planet:</strong> Mars</li>
+        <li><strong>Deity:</strong> Soma (Moon God)</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>⭐ Stars of Mrigashira Nakshatra</h2>
+      <ul>
+        <li><strong>Primary Stars:</strong> λ Orionis (Meissa)</li>
+        <li><strong>Constellation:</strong> Orion</li>
+        <li><strong>Nature:</strong> Gentle but inquisitive stellar pattern</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>📏 Distance from Earth</h2>
+      <ul>
+        <li><strong>Meissa:</strong> ~1100 light-years</li>
+        <li>Marks the head of the Orion constellation</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>🌌 How Mrigashira Appears in the Sky</h2>
+      <p class="intro">
+        Mrigashira appears as the head of Orion, with Meissa shining softly
+        above the famous Orion Belt. The pattern reflects the alert gaze
+        of a deer scanning the sky.
+      </p>
+
+      <!-- VISUAL SKY -->
+      <div class="sky-box">
+        <div class="star main" data-name="Meissa (λ Orionis)" style="top: 35%; left: 50%;"></div>
+        <div class="star" data-name="Mintaka" style="top: 55%; left: 42%;"></div>
+        <div class="star" data-name="Alnilam" style="top: 55%; left: 50%;"></div>
+        <div class="star" data-name="Alnitak" style="top: 55%; left: 58%;"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 Akashdarshan ✨
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>27 Nakshatras | Akashdarshan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: white;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 50px;
+      background: rgba(2,6,23,0.7);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    header a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    header a:hover {
+      text-shadow: 0 0 12px #60a5fa;
+    }
+
+    /* SECTION */
+    .nakshatra-section {
+      min-height: 100vh;
+      padding: 140px 30px 80px;
+      text-align: center;
+    }
+
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 60px;
+      color: #fde047;
+      text-shadow: 0 0 30px rgba(250,204,21,0.7);
+    }
+
+    /* GRID */
+    .nakshatra-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* TILE (DIV + LINK SAME STYLE) */
+    .nakshatra-tile {
+      height: 120px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 25px rgba(96,165,250,0.25);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+      text-decoration: none;
+      color: white;
+    }
+
+    .nakshatra-tile:hover {
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 0 0 45px rgba(96,165,250,0.8);
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+    }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      .title {
+        font-size: 2.3rem;
+      }
+
+      .nakshatra-tile {
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div>🌌 Akashdarshan</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore</a>
+    </nav>
+  </header>
+
+  <!-- NAKSHATRAS -->
+  <section class="nakshatra-section">
+    <h1 class="title">🌙 27 Nakshatras</h1>
+
+    <div class="nakshatra-grid">
+
+      <!-- CLICKABLE -->
+      <a href="Ashwini.html" class="nakshatra-tile">Ashwini</a>
+      <a href="Bharani.html" class="nakshatra-tile">Bharani</a>
+      <a href="Krittika.html" class="nakshatra-tile">Krittika</a>
+      <a href="Rohini.html" class="nakshatra-tile">Rohini</a>
+      <a  href="Mrigashira.html" class="nakshatra-tile">Mrigashira</a>
+      <a href="Ardra.html" class="nakshatra-tile">Ardra</a>
+      <a href="Punarvasu.html" class="nakshatra-tile">Punarvasu</a>
+      <a href="Pushya.html" class="nakshatra-tile">Pushya</a>
+      <a href="Ashlesha.html" class="nakshatra-tile">Ashlesha</a>
+      <a href="Magha.html" class="nakshatra-tile">Magha</a>
+      <!-- NORMAL TILES -->
+      
+      <div class="nakshatra-tile">Purva Phalguni</div>
+      <div class="nakshatra-tile">Uttara Phalguni</div>
+      <div class="nakshatra-tile">Hasta</div>
+      <div class="nakshatra-tile">Chitra</div>
+      <div class="nakshatra-tile">Swati</div>
+      <div class="nakshatra-tile">Vishakha</div>
+      <div class="nakshatra-tile">Anuradha</div>
+      <div class="nakshatra-tile">Jyeshtha</div>
+      <div class="nakshatra-tile">Mula</div>
+      <div class="nakshatra-tile">Purva Ashadha</div>
+      <div class="nakshatra-tile">Uttara Ashadha</div>
+      <div class="nakshatra-tile">Shravana</div>
+      <div class="nakshatra-tile">Dhanishta</div>
+      <div class="nakshatra-tile">Shatabhisha</div>
+      <div class="nakshatra-tile">Purva Bhadrapada</div>
+      <div class="nakshatra-tile">Uttara Bhadrapada</div>
+      <div class="nakshatra-tile">Revati</div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Akashdarshan ✨
+  </footer>
+
+</body>
+</html>

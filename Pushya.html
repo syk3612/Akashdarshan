@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pushya Nakshatra | Akashdarshan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #020617, #000);
+      color: white;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 15px 50px;
+      background: rgba(2,6,23,0.7);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    header a {
+      color: #dbeafe;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+
+    header a:hover {
+      text-shadow: 0 0 12px #60a5fa;
+    }
+
+    /* MAIN */
+    .content {
+      min-height: 100vh;
+      padding: 160px 60px 80px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* TITLE */
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      text-shadow: 0 0 35px rgba(96,165,250,0.7);
+    }
+
+    .dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #dbeafe, #60a5fa);
+      box-shadow: 0 0 25px rgba(96,165,250,1);
+    }
+
+    /* INTRO */
+    .intro {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: #e5e7eb;
+      margin-bottom: 45px;
+      max-width: 720px;
+    }
+
+    /* BLOCK */
+    .block {
+      margin-bottom: 45px;
+    }
+
+    .block h2 {
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+      color: #93c5fd;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .block ul {
+      padding-left: 20px;
+    }
+
+    .block li {
+      margin-bottom: 10px;
+      color: #dbeafe;
+      line-height: 1.7;
+    }
+
+    /* SKY BOX */
+    .sky-box {
+      margin-top: 20px;
+      height: 240px;
+      border-radius: 20px;
+      background: radial-gradient(circle at center, #020617, #000);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(96,165,250,0.4);
+    }
+
+    /* STARS */
+    .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(255,255,255,0.9);
+      cursor: pointer;
+    }
+
+    .star.main {
+      width: 14px;
+      height: 14px;
+      background: #dbeafe;
+      box-shadow: 0 0 35px rgba(96,165,250,1);
+    }
+
+    /* TOOLTIP */
+    .star::after {
+      content: attr(data-name);
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(2,6,23,0.9);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      color: #93c5fd;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      box-shadow: 0 0 12px rgba(96,165,250,0.7);
+    }
+
+    .star:hover::after {
+      opacity: 1;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .content {
+        padding: 140px 25px 70px;
+      }
+
+      .title {
+        font-size: 2.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div>🌌 Akashdarshan</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="nakshatra.html">Nakshatras</a>
+    </nav>
+  </header>
+
+  <!-- CONTENT -->
+  <section class="content">
+
+    <h1 class="title">
+      <div class="dot"></div>
+      Pushya
+    </h1>
+
+    <p class="intro">
+      Pushya Nakshatra is the most nourishing and auspicious of all Nakshatras.
+      It represents growth, support, discipline, and prosperity — like a caring
+      force that sustains life and stability.
+    </p>
+
+    <div class="block">
+      <h2>🔭 Basic Facts</h2>
+      <ul>
+        <li><strong>Zodiac Sign:</strong> Cancer (Karka)</li>
+        <li><strong>Symbol:</strong> Cow’s Udder / Flower / Wheel</li>
+        <li><strong>Ruling Planet:</strong> Saturn</li>
+        <li><strong>Deity:</strong> Brihaspati (Guru)</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>⭐ Stars of Pushya Nakshatra</h2>
+      <ul>
+        <li><strong>Primary Star:</strong> γ Cancri (Asellus Borealis)</li>
+        <li><strong>Nearby Stars:</strong> δ Cancri (Asellus Australis)</li>
+        <li><strong>Constellation:</strong> Cancer</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>📏 Distance from Earth</h2>
+      <ul>
+        <li><strong>Asellus Borealis:</strong> ~181 light-years</li>
+        <li><strong>Asellus Australis:</strong> ~136 light-years</li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>🌌 How Pushya Appears in the Sky</h2>
+      <p class="intro">
+        Pushya appears as gentle stars near the Beehive Cluster in Cancer.
+        The formation resembles nourishment and protection, symbolizing
+        stability, care, and prosperity.
+      </p>
+
+      <!-- VISUAL SKY -->
+      <div class="sky-box">
+        <div class="star main" data-name="Asellus Borealis" style="top: 45%; left: 48%;"></div>
+        <div class="star main" data-name="Asellus Australis" style="top: 52%; left: 52%;"></div>
+
+        <div class="star" data-name="Tarf" style="top: 35%; left: 60%;"></div>
+        <div class="star" data-name="Acubens" style="top: 65%; left: 40%;"></div>
+        <div class="star" data-name="Beehive Cluster" style="top: 48%; left: 60%;"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    © 2025 Akashdarshan ✨
+  </footer>
+
+</body>
+</html>
